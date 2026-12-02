@@ -1,0 +1,38 @@
+# Mean-to-Maximum Soil Moisture Automatic Drip Irrigation Configuration
+# Crop: Jamun (Syzygium cumini)
+# Mode: Historical Dataset Replay & Software Pump Simulation (Hardware-Ready for ESP32)
+
+irrigation:
+  # Approved thresholds (Mean M = 11.69%, Max X = 23.1%) applied to validated
+  # Soil_Moisture rows (N = 4,465), excluding 1,751 disconnected sensor rows.
+  mean_threshold: 11.69         # Lower threshold (M): S(t) <= M -> PUMP ON
+  max_threshold: 23.1           # Upper threshold (X): S(t) >= X -> PUMP OFF
+  threshold_source: "Calibrated soil moisture targets (hybrid_17_vwc_inf_zero.csv, N=4,465 valid: Mean=11.69%, Max=23.10%)"
+
+  soil_moisture_column: "Soil_Moisture"
+  raw_sensor_column: "Soil_Moisture_Sensor"
+  timestamp_column: "DateTime"
+
+  sensor_validation_settings:
+    valid_vwc_min: 0.0
+    valid_vwc_max: 60.0                # Reject values above saturation / synthetic 91.109% ceiling
+    reject_zero_raw_sensor: true       # Soil_Moisture_Sensor <= 0 indicates disconnected probe
+    synthetic_artifact_value: 91.10928364
+    synthetic_artifact_tol: 0.001
+    check_auxiliary_humidity: false    # Keep Soil_Moisture validity primary; report humidity anomalies in audit
+    ambient_humidity_min: 0.0
+    ambient_humidity_max: 100.0
+
+  # Optional emitter flow rate in Liters/Hour. Keep null when physical flow rate is unknown.
+  flow_rate_lph: null
+
+  simulation_settings:
+    default_step_minutes: 30.0
+    max_continuous_gap_minutes: 120.0  # Caps gap attribution during multi-day sensor outages
+    dataset_csv: "../hybrid_17_vwc_inf_zero.csv"
+
+paths:
+  results_dir: "results/irrigation"
+  figures_dir: "results/irrigation/figures"
+  metrics_dir: "results/irrigation/metrics"
+  logs_dir: "results/irrigation/logs"

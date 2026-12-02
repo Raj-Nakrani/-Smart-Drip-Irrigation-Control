@@ -1,0 +1,38 @@
+[
+  {
+    "policy": "fixed_schedule",
+    "total_records": 6216,
+    "total_active_hours": 69.5,
+    "total_water_liters": 1112.0,
+    "switching_events": 278,
+    "sensor_fault_count": 1751,
+    "invalid_reading_count": 1751,
+    "safety_shutdown_count": 0,
+    "flow_rate_lph": 16.0,
+    "historical_span_days": 188
+  },
+  {
+    "policy": "naive_threshold",
+    "total_records": 6216,
+    "total_active_hours": 622.5,
+    "total_water_liters": 9960.0,
+    "switching_events": 28,
+    "sensor_fault_count": 1751,
+    "invalid_reading_count": 1751,
+    "safety_shutdown_count": 0,
+    "flow_rate_lph": 16.0,
+    "historical_span_days": 188
+  },
+  {
+    "policy": "intelligent_hysteresis",
+    "total_records": 6216,
+    "total_active_hours": 312.0,
+    "total_water_liters": 4992.0,
+    "switching_events": 646,
+    "sensor_fault_count": 1751,
+    "invalid_reading_count": 1751,
+    "safety_shutdown_count": 322,
+    "flow_rate_lph": 16.0,
+    "historical_span_days": 188
+  }
+]

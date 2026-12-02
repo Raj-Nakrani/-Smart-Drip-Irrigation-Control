@@ -1,0 +1,4 @@
+policy,total_records,total_active_hours,total_water_liters,switching_events,sensor_fault_count,invalid_reading_count,safety_shutdown_count,flow_rate_lph,historical_span_days
+fixed_schedule,6216,69.5,1112.0,278,1751,1751,0,16.0,188
+naive_threshold,6216,622.5,9960.0,28,1751,1751,0,16.0,188
+intelligent_hysteresis,6216,312.0,4992.0,646,1751,1751,322,16.0,188

@@ -1,0 +1,36 @@
+test_img_idx,test_file,test_class,nearest_trainval_idx,nearest_trainval_file,nearest_trainval_class,nearest_trainval_split,dhash_hamming_dist
+1142,20230502_104814.jpg,anthracnose,1141,20230502_104814 (1).jpg,anthracnose,train,0
+3041,IMG-20230326-WA0004.jpg,anthracnose,3038,IMG-20230325-WA0037.jpg,anthracnose,train,0
+4177,20230926_173337 (1).jpg,healthy,4178,20230926_173337.jpg,healthy,train,0
+4149,20230922_095146 (1).jpg,healthy,4150,20230922_095146.jpg,healthy,train,0
+4169,20230923_163314 (1).jpg,healthy,4170,20230923_163314.jpg,healthy,train,0
+4175,20230926_103549 (1).jpg,healthy,4176,20230926_103549.jpg,healthy,train,0
+4132,20230919_162935 (1).jpg,healthy,4133,20230919_162935.jpg,healthy,train,0
+4191,IMG-20230326-WA0002.jpg,healthy,3038,IMG-20230325-WA0037.jpg,anthracnose,train,0
+4135,20230920_104115 (1).jpg,healthy,4136,20230920_104115.jpg,healthy,train,0
+458,20230918_115010.jpg,leaf_spot,457,20230918_115010 (1).jpg,leaf_spot,train,0
+558,20230922_172406 (1).jpg,leaf_spot,559,20230922_172406.jpg,leaf_spot,train,0
+614,20230925_173205.jpg,leaf_spot,613,20230925_173205 (1).jpg,leaf_spot,val,0
+508,20230921_091926.jpg,leaf_spot,507,20230921_091926 (1).jpg,leaf_spot,train,0
+643,20230926_173905 (1).jpg,leaf_spot,644,20230926_173905.jpg,leaf_spot,val,0
+498,20230920_104529 (1).jpg,leaf_spot,499,20230920_104529.jpg,leaf_spot,train,0
+576,20230923_102536.jpg,leaf_spot,575,20230923_102536 (1).jpg,leaf_spot,train,0
+574,20230923_102532.jpg,leaf_spot,573,20230923_102532 (1).jpg,leaf_spot,train,0
+471,20230919_120248.jpg,leaf_spot,470,20230919_120248 (1).jpg,leaf_spot,val,0
+630,20230926_103751 (1).jpg,leaf_spot,631,20230926_103751.jpg,leaf_spot,train,0
+524,20230921_171117.jpg,leaf_spot,523,20230921_171117 (1).jpg,leaf_spot,train,0
+656,20230927_104910 (1).jpg,leaf_spot,657,20230927_104910.jpg,leaf_spot,val,0
+562,20230923_102431 (1).jpg,leaf_spot,563,20230923_102431.jpg,leaf_spot,val,0
+489,20230920_104427.jpg,leaf_spot,488,20230920_104427 (1).jpg,leaf_spot,train,0
+502,20230920_104539 (1).jpg,leaf_spot,503,20230920_104539.jpg,leaf_spot,train,0
+491,20230920_104434.jpg,leaf_spot,490,20230920_104434 (1).jpg,leaf_spot,train,0
+466,20230919_120223 (1).jpg,leaf_spot,467,20230919_120223.jpg,leaf_spot,train,0
+615,20230925_173211 (1).jpg,leaf_spot,616,20230925_173211.jpg,leaf_spot,train,0
+653,20230927_104847.jpg,leaf_spot,652,20230927_104847 (1).jpg,leaf_spot,train,0
+641,20230926_173859 (1).jpg,leaf_spot,642,20230926_173859.jpg,leaf_spot,val,0
+510,20230921_091932.jpg,leaf_spot,509,20230921_091932 (1).jpg,leaf_spot,train,0
+492,20230920_104440 (1).jpg,leaf_spot,493,20230920_104440.jpg,leaf_spot,train,0
+619,20230925_173227 (1).jpg,leaf_spot,620,20230925_173227.jpg,leaf_spot,train,0
+555,20230922_172350.jpg,leaf_spot,554,20230922_172350 (1).jpg,leaf_spot,val,0
+2975,20230926_103601.jpg,anthracnose,2974,20230926_103600.jpg,anthracnose,val,2
+4086,20230819_180811.jpg,healthy,696,20230317_182941.jpg,anthracnose,val,2

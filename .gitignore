@@ -1,0 +1,80 @@
+# ==============================================================================
+# Project .gitignore — Jamun Crop Disease Detection & Smart Drip Irrigation
+# ==============================================================================
+
+# --- Python Bytecode & Packaging ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Testing, Coverage & Linters ---
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# --- Caches, Binary Memmaps & Downloaded Pretrained Hubs (regenerable) ---
+data_cache/
+.hf_cache/
+.keras/
+*.dat
+*.npy
+*.npz
+*.memmap
+
+# --- Heavyweight / Experimental Model Checkpoints ---
+# Ignores large Keras baselines (e.g., 80 MB Xception) and ablation candidates,
+# while preserving the ~8.7 MB active Streamlit model (models/hf_mobilenetv2_jamun/)
+# and lightweight sensor models so the app & tests work right after cloning.
+models/experiments/
+models/image_*.keras
+models/sensor_engineered_*
+models/sensor_temporal_audit_*
+# Uncomment below to ignore all trained model binaries completely:
+# *.keras
+# *.h5
+# *.safetensors
+# *.pt
+# *.pth
+# *.joblib
+# *.pkl
+
+# --- Backups, Runtime Logs & Temporary Files ---
+backups/
+*.log
+results/logs/
+results/irrigation/logs/
+*.tmp
+*.bak
+*.swp
+~$*
+
+# --- Streamlit Local Config & Environment Secrets ---
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# --- OS & IDE Artifacts ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.code-workspace

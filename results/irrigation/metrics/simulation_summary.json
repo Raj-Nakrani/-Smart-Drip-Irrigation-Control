@@ -1,0 +1,20 @@
+{
+  "mean_threshold": 11.69,
+  "max_threshold": 23.1,
+  "threshold_source": "Calibrated soil moisture targets (hybrid_17_vwc_inf_zero.csv, N=4,465 valid: Mean=11.69%, Max=23.10%)",
+  "total_records": 6216,
+  "valid_records": 4465,
+  "invalid_records": 1751,
+  "pump_on_events": 6,
+  "pump_off_events": 6,
+  "completed_episodes": 6,
+  "sensor_fault_forced_off_transitions": 0,
+  "outage_gaps_capped_count": 18,
+  "total_observed_irrigation_minutes": 51710.23,
+  "total_observed_irrigation_hours": 861.84,
+  "total_wall_clock_irrigation_minutes": 58884.65,
+  "total_wall_clock_irrigation_hours": 981.41,
+  "flow_rate_lph": null,
+  "estimated_water_liters_simulated": null,
+  "simulated_hardware": true
+}

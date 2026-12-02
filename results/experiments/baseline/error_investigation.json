@@ -1,0 +1,141 @@
+{
+  "total_errors_on_test": 49,
+  "pairwise_error_counts": [
+    {
+      "true_class": "Anthracnose",
+      "pred_class": "Healthy",
+      "count": 24
+    },
+    {
+      "true_class": "Anthracnose",
+      "pred_class": "Leaf Spot",
+      "count": 14
+    },
+    {
+      "true_class": "Healthy",
+      "pred_class": "Anthracnose",
+      "count": 7
+    },
+    {
+      "true_class": "Leaf Spot",
+      "pred_class": "Anthracnose",
+      "count": 4
+    }
+  ],
+  "anthracnose_to_healthy_count": 24,
+  "healthy_to_anthracnose_count": 7,
+  "anth_to_healthy_mean_conf": 78.16,
+  "anth_to_healthy_mean_brightness": 133.81,
+  "correct_anthracnose_mean_brightness": 149.55,
+  "anth_to_healthy_mean_std": 38.8,
+  "correct_anthracnose_mean_std": 35.31,
+  "top_anth_to_healthy_examples": [
+    {
+      "filename": "20230822_185447.jpg",
+      "conf_pred": 99.64,
+      "prob_anthracnose": 0.35,
+      "mean_brightness": 103.6,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230514_122139.jpg",
+      "conf_pred": 97.1,
+      "prob_anthracnose": 2.9,
+      "mean_brightness": 122.8,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230615_095521.jpg",
+      "conf_pred": 97.06,
+      "prob_anthracnose": 2.9,
+      "mean_brightness": 151.31,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230725_125409.jpg",
+      "conf_pred": 97.03,
+      "prob_anthracnose": 2.82,
+      "mean_brightness": 171.87,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230511_182621.jpg",
+      "conf_pred": 96.06,
+      "prob_anthracnose": 3.94,
+      "mean_brightness": 134.62,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230803_103259.jpg",
+      "conf_pred": 94.22,
+      "prob_anthracnose": 5.23,
+      "mean_brightness": 136.64,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230607_183439.jpg",
+      "conf_pred": 94.06,
+      "prob_anthracnose": 5.91,
+      "mean_brightness": 128.63,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230428_181952.jpg",
+      "conf_pred": 93.47,
+      "prob_anthracnose": 6.51,
+      "mean_brightness": 113.33,
+      "orig_res": "4624x2084"
+    }
+  ],
+  "top_healthy_to_anth_examples": [
+    {
+      "filename": "20230818_111237.jpg",
+      "conf_pred": 95.7,
+      "prob_healthy": 1.01,
+      "mean_brightness": 164.94,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230806_115741.jpg",
+      "conf_pred": 90.12,
+      "prob_healthy": 9.63,
+      "mean_brightness": 127.86,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230618_121157.jpg",
+      "conf_pred": 87.23,
+      "prob_healthy": 12.68,
+      "mean_brightness": 156.75,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230407_140558.jpg",
+      "conf_pred": 82.83,
+      "prob_healthy": 17.17,
+      "mean_brightness": 155.52,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230412_184417.jpg",
+      "conf_pred": 81.13,
+      "prob_healthy": 18.84,
+      "mean_brightness": 122.75,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230801_155408.jpg",
+      "conf_pred": 71.16,
+      "prob_healthy": 4.57,
+      "mean_brightness": 150.41,
+      "orig_res": "4624x2084"
+    },
+    {
+      "filename": "20230616_175728.jpg",
+      "conf_pred": 63.44,
+      "prob_healthy": 34.18,
+      "mean_brightness": 136.85,
+      "orig_res": "4624x2084"
+    }
+  ]
+}

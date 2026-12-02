@@ -1,0 +1,25 @@
+{
+  "sensor_audit": {
+    "total_rows": 6216,
+    "total_cols": 13,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "zero_soil_moisture_sensor_rows": 1751,
+    "negative_humidity_rows": 15,
+    "datetime_min": "2023-03-15 21:22:03",
+    "datetime_max": "2023-09-20 17:14:44",
+    "unique_dates": 165
+  },
+  "image_audit": {
+    "total_images": 4195,
+    "class_counts": {
+      "anthracnose": 2389,
+      "healthy": 1148,
+      "leaf_spot": 658
+    },
+    "corrupt_images": 0,
+    "unique_resolutions": {
+      "(4624, 2084)": 4195
+    }
+  }
+}

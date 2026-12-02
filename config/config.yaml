@@ -1,0 +1,129 @@
+# Configuration for Multimodal Jamun Crop Disease Detection
+# Reference: Garg et al., IEEE Trans. Agrifood Electronics, Vol. 3, No. 2 (2025)
+
+project:
+  name: "Jamun Crop Disease Detection - Multimodal Data Fusion"
+  seed: 42
+  class_names:
+    - "leaf_spot"
+    - "anthracnose"
+    - "healthy"
+  display_names:
+    leaf_spot: "Leaf Spot"
+    anthracnose: "Anthracnose"
+    healthy: "Healthy"
+
+paths:
+  sensor_csv: "../hybrid_17_vwc_inf_zero.csv"
+  image_dirs:
+    leaf_spot: "../leaf_spot/leaf_spot"
+    anthracnose: "../Anthracnose/Anthracnose"
+    healthy: "../Healthy/Healthy"
+  cache_dir: "data_cache"
+  models_dir: "models"
+  results_dir: "results"
+  figures_dir: "results/figures"
+  metrics_dir: "results/metrics"
+  predictions_dir: "results/predictions"
+  logs_dir: "results/logs"
+  reports_dir: "reports"
+
+data:
+  sensor_features:
+    - "Ambient_Temperature"
+    - "Ambient_Humidity"
+    - "Leaf_Wetness_Duration"
+    - "Soil_Temperature"
+    - "Soil_Moisture"
+  label_columns:
+    - "leaf_spot"
+    - "anthracnose"
+    - "Healthy"
+  image_size: [224, 224]
+  channels: 3
+  test_size: 0.20
+  val_size_of_trainval: 0.20
+  split_overlapping_multilabel: true
+  clip_negative_humidity: false  # Configurable option evaluated in preprocessing/ablation
+
+training:
+  epochs: 50
+  batch_size: 8
+  focal_loss_gamma: 2.0
+  early_stopping_patience: 10
+  reduce_lr_patience: 4
+  reduce_lr_factor: 0.5
+  min_lr: 1.0e-7
+  use_class_weights: true
+  use_balanced_generator: true
+
+# Table S.I: 9 Hybrid MLP-CNN Configurations from Supplementary Material
+hybrid_models:
+  Model_1:
+    mlp_layers: [8, 16, 8]
+    conv_filters: [16, 32, 64]
+    cnn_fc_layers: [8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.01
+    dropout: 0.3
+  Model_2:
+    mlp_layers: [8, 16, 16]
+    conv_filters: [32, 64, 64]
+    cnn_fc_layers: [32, 8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.001
+    dropout: 0.3
+  Model_3:
+    mlp_layers: [8, 16, 16]
+    conv_filters: [16, 32, 64]
+    cnn_fc_layers: [32, 8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.001
+    dropout: 0.5
+  Model_4:
+    mlp_layers: [8, 16, 32]
+    conv_filters: [16, 32, 64]
+    cnn_fc_layers: [8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.001
+    dropout: 0.3
+  Model_5:
+    mlp_layers: [8, 16, 16, 8]
+    conv_filters: [32, 64, 64, 128]
+    cnn_fc_layers: [32, 8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.001
+    dropout: 0.3
+  Model_6:
+    mlp_layers: [8, 16, 8]
+    conv_filters: [16, 32, 64]
+    cnn_fc_layers: [8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.001
+    dropout: 0.3
+  Model_7:
+    mlp_layers: [8, 16, 8]
+    conv_filters: [16, 32, 64]
+    cnn_fc_layers: [8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.0001
+    dropout: 0.3
+  Model_8:
+    mlp_layers: [8, 16, 32, 8]
+    conv_filters: [16, 32, 64, 128]
+    cnn_fc_layers: [32, 8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.00001
+    dropout: 0.5
+  Model_9:
+    mlp_layers: [8, 16, 32, 8]
+    conv_filters: [16, 32, 64, 128]
+    cnn_fc_layers: [32, 8, 4]
+    fusion_mlp_layers: [4, 3]
+    learning_rate: 0.00001
+    dropout: 0.3
+
+evaluation:
+  bootstrap_iterations: 1000
+  confidence_level: 0.95
+  balanced_test_size: 1400

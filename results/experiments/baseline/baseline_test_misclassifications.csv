@@ -1,0 +1,50 @@
+img_idx,filename,filepath,true_class,pred_class,prob_leaf_spot,prob_anthracnose,prob_healthy,brightness,contrast_std,sharpness_lapvar
+1303,20230511_182621.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230511_182621.jpg,Anthracnose,Healthy,0.0,0.0394,0.9606,139.58,26.0,145.45
+2537,20230821_180042.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230821_180042.jpg,Anthracnose,Healthy,0.0003,0.2964,0.7032,143.14,18.64,53.58
+1020,20230420_120328.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230420_120328.jpg,Anthracnose,Healthy,0.0001,0.4997,0.5002,119.31,36.8,170.88
+3833,20230618_121157.jpg,D:\DAU\Minor_Project\Healthy\Healthy\20230618_121157.jpg,Healthy,Anthracnose,0.0009,0.8723,0.1268,164.54,25.8,134.27
+1737,20230622_180222.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230622_180222.jpg,Anthracnose,Leaf Spot,0.6756,0.3233,0.001,164.98,23.72,204.98
+2891,20230922_172246.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230922_172246.jpg,Anthracnose,Healthy,0.0202,0.056,0.9238,163.45,25.81,150.99
+735,20230321_115525.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230321_115525.jpg,Anthracnose,Leaf Spot,0.865,0.0735,0.0616,165.58,20.48,123.17
+1369,20230515_174427.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230515_174427.jpg,Anthracnose,Leaf Spot,0.9919,0.0067,0.0013,159.66,22.81,44.2
+823,20230401_191852.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230401_191852.jpg,Anthracnose,Healthy,0.0001,0.2638,0.7361,87.27,84.66,246.23
+3033,20230927_104829.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230927_104829.jpg,Anthracnose,Leaf Spot,0.9623,0.0374,0.0003,139.2,27.13,160.65
+3248,20230407_140558.jpg,D:\DAU\Minor_Project\Healthy\Healthy\20230407_140558.jpg,Healthy,Anthracnose,0.0001,0.8283,0.1717,160.88,27.79,109.73
+2739,20230916_170620.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230916_170620.jpg,Anthracnose,Healthy,0.0121,0.1417,0.8462,164.7,22.73,51.58
+614,20230925_173205.jpg,D:\DAU\Minor_Project\leaf_spot\leaf_spot\20230925_173205.jpg,Leaf Spot,Anthracnose,0.3851,0.6135,0.0014,144.35,31.32,118.67
+4071,20230818_111237.jpg,D:\DAU\Minor_Project\Healthy\Healthy\20230818_111237.jpg,Healthy,Anthracnose,0.0328,0.957,0.0101,165.77,32.29,170.22
+1451,20230607_183439.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230607_183439.jpg,Anthracnose,Healthy,0.0003,0.0591,0.9406,133.8,38.38,236.36
+2552,20230822_185447.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230822_185447.jpg,Anthracnose,Healthy,0.0001,0.0035,0.9964,110.83,28.98,33.07
+3997,20230806_115741.jpg,D:\DAU\Minor_Project\Healthy\Healthy\20230806_115741.jpg,Healthy,Anthracnose,0.0025,0.9012,0.0963,130.07,28.59,58.78
+2513,20230819_180756.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230819_180756.jpg,Anthracnose,Leaf Spot,0.8473,0.1519,0.0008,142.39,24.24,44.74
+2642,20230910_111019.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230910_111019.jpg,Anthracnose,Leaf Spot,0.427,0.4028,0.1702,175.1,22.08,163.31
+484,20230919_163214.jpg,D:\DAU\Minor_Project\leaf_spot\leaf_spot\20230919_163214.jpg,Leaf Spot,Anthracnose,0.1649,0.4447,0.3905,133.86,36.86,273.71
+3818,20230616_175728.jpg,D:\DAU\Minor_Project\Healthy\Healthy\20230616_175728.jpg,Healthy,Anthracnose,0.0238,0.6345,0.3418,139.99,33.26,280.17
+1380,20230516_165438.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230516_165438.jpg,Anthracnose,Healthy,0.0207,0.3708,0.6085,161.35,29.89,154.93
+1825,20230718_185048.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230718_185048.jpg,Anthracnose,Healthy,0.0016,0.2168,0.7816,98.03,27.3,115.37
+600,20230925_111441 (1).jpg,D:\DAU\Minor_Project\leaf_spot\leaf_spot\20230925_111441 (1).jpg,Leaf Spot,Anthracnose,0.2746,0.7248,0.0006,159.02,28.59,149.08
+3010,20230926_173838.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230926_173838.jpg,Anthracnose,Leaf Spot,0.6926,0.3063,0.0011,156.44,28.5,134.32
+750,20230323_121651.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230323_121651.jpg,Anthracnose,Leaf Spot,0.7055,0.2382,0.0563,135.91,42.92,378.52
+1125,20230428_181703.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230428_181703.jpg,Anthracnose,Healthy,0.0035,0.2632,0.7333,147.75,25.01,145.8
+2327,20230813_105706.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230813_105706.jpg,Anthracnose,Healthy,0.005,0.2706,0.7245,158.17,47.94,217.93
+2088,20230803_103259.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230803_103259.jpg,Anthracnose,Healthy,0.0055,0.0523,0.9422,137.87,34.64,133.35
+1346,20230514_122139.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230514_122139.jpg,Anthracnose,Healthy,0.0,0.029,0.971,131.48,33.07,151.83
+1086,20230425_114242.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230425_114242.jpg,Anthracnose,Healthy,0.0006,0.272,0.7274,164.32,26.65,91.98
+1822,20230718_185008.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230718_185008.jpg,Anthracnose,Healthy,0.0005,0.3297,0.6699,123.48,37.48,184.28
+2795,20230919_163150.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230919_163150.jpg,Anthracnose,Leaf Spot,0.4542,0.1364,0.4095,143.49,39.19,114.4
+3008,20230926_173811.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230926_173811.jpg,Anthracnose,Healthy,0.0331,0.3213,0.6456,146.56,34.05,325.87
+562,20230923_102431 (1).jpg,D:\DAU\Minor_Project\leaf_spot\leaf_spot\20230923_102431 (1).jpg,Leaf Spot,Anthracnose,0.3032,0.6967,0.0,160.04,26.08,86.73
+1042,20230422_122927.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230422_122927.jpg,Anthracnose,Leaf Spot,0.9927,0.0062,0.0011,123.07,52.71,258.2
+1856,20230725_125409.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230725_125409.jpg,Anthracnose,Healthy,0.0015,0.0282,0.9703,173.13,27.81,180.62
+1132,20230428_181952.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230428_181952.jpg,Anthracnose,Healthy,0.0001,0.0651,0.9348,120.25,33.57,73.34
+1582,20230615_095521.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230615_095521.jpg,Anthracnose,Healthy,0.0004,0.029,0.9706,153.46,37.36,170.68
+2697,20230914_101746.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230914_101746.jpg,Anthracnose,Leaf Spot,0.7305,0.2065,0.063,162.17,29.61,264.84
+1455,20230608_113631.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230608_113631.jpg,Anthracnose,Healthy,0.0004,0.4729,0.5268,171.15,22.63,159.68
+2874,20230922_095240.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230922_095240.jpg,Anthracnose,Leaf Spot,0.7605,0.2273,0.0122,164.47,28.78,104.01
+764,20230324_190239.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230324_190239.jpg,Anthracnose,Healthy,0.0024,0.1255,0.8721,63.87,43.94,101.84
+2684,20230914_101423.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230914_101423.jpg,Anthracnose,Leaf Spot,0.6888,0.3112,0.0,158.99,27.39,190.28
+3311,20230412_184417.jpg,D:\DAU\Minor_Project\Healthy\Healthy\20230412_184417.jpg,Healthy,Anthracnose,0.0003,0.8113,0.1884,130.48,29.89,53.86
+2810,20230920_104258.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230920_104258.jpg,Anthracnose,Healthy,0.0228,0.4769,0.5003,144.61,26.82,119.33
+3958,20230801_155408.jpg,D:\DAU\Minor_Project\Healthy\Healthy\20230801_155408.jpg,Healthy,Anthracnose,0.2426,0.7116,0.0457,154.23,28.08,206.75
+675,20230315_181532.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230315_181532.jpg,Anthracnose,Leaf Spot,0.7801,0.2199,0.0,141.25,28.26,252.36
+1626,20230617_180506.jpg,D:\DAU\Minor_Project\Anthracnose\Anthracnose\20230617_180506.jpg,Anthracnose,Healthy,0.0019,0.4246,0.5735,152.65,31.12,73.5

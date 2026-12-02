@@ -1,0 +1,81 @@
+{
+  "total_images": 4195,
+  "split_sizes": {
+    "train": 2684,
+    "val": 672,
+    "test": 839
+  },
+  "split_method": "Random stratified (img_idx) 64% train / 16% val / 20% test, seed=42",
+  "class_distribution_and_quality": {
+    "leaf_spot": {
+      "total": 658,
+      "pct_of_dataset": 15.69,
+      "train_count": 421,
+      "val_count": 105,
+      "test_count": 132,
+      "corrupt_count": 0,
+      "copy_suffix_files": 108,
+      "mean_brightness": 157.9,
+      "mean_contrast_std": 29.35,
+      "median_sharpness_lapvar": 112.5,
+      "low_sharpness_lt30_count": 4,
+      "dark_images_lt50_count": 0,
+      "overexposed_gt210_count": 0,
+      "top_resolutions": {
+        "4624x2084": 658
+      }
+    },
+    "anthracnose": {
+      "total": 2389,
+      "pct_of_dataset": 56.95,
+      "train_count": 1528,
+      "val_count": 383,
+      "test_count": 478,
+      "corrupt_count": 0,
+      "copy_suffix_files": 9,
+      "mean_brightness": 152.09,
+      "mean_contrast_std": 29.51,
+      "median_sharpness_lapvar": 136.97,
+      "low_sharpness_lt30_count": 6,
+      "dark_images_lt50_count": 10,
+      "overexposed_gt210_count": 0,
+      "top_resolutions": {
+        "4624x2084": 2389
+      }
+    },
+    "healthy": {
+      "total": 1148,
+      "pct_of_dataset": 27.37,
+      "train_count": 735,
+      "val_count": 184,
+      "test_count": 229,
+      "corrupt_count": 0,
+      "copy_suffix_files": 36,
+      "mean_brightness": 150.86,
+      "mean_contrast_std": 30.24,
+      "median_sharpness_lapvar": 103.91,
+      "low_sharpness_lt30_count": 10,
+      "dark_images_lt50_count": 9,
+      "overexposed_gt210_count": 0,
+      "top_resolutions": {
+        "4624x2084": 1148
+      }
+    }
+  },
+  "corrupt_images_total": 0,
+  "duplicate_and_leakage_audit": {
+    "exact_sha256_duplicate_clusters": 112,
+    "exact_sha256_duplicate_images": 224,
+    "exact_sha256_cross_class_clusters": 1,
+    "exact_sha256_test_leakage_images": 31,
+    "filename_copy_suffix_total": 153,
+    "shared_filename_stem_clusters": 112,
+    "shared_stem_cross_class_clusters": 1,
+    "shared_stem_test_overlap_images": 31,
+    "dhash_exact_match_test_images": 33,
+    "dhash_near_dup_dist_le4_test_images": 35,
+    "dhash_near_dup_cross_class_test_images": 2,
+    "shared_capture_dates_train_test": 131,
+    "total_unique_capture_dates_test": 132
+  }
+}

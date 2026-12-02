@@ -1,0 +1,7 @@
+episode_id,start_time,stop_time,wall_clock_duration_minutes,observed_active_minutes,start_soil_moisture,end_soil_moisture,stop_reason,estimated_water_liters_observed
+1,2023-04-04 13:17:29,2023-04-04 22:18:53,541.4,541.4,6.593829153602837,25.31515359001899,Soil moisture 25.32% >= Maximum Threshold (23.10%): Turning PUMP OFF.,
+2,2023-04-18 02:01:48,2023-04-20 20:56:45,4014.95,4014.95,11.61884250582984,32.47570191901994,Soil moisture 32.48% >= Maximum Threshold (23.10%): Turning PUMP OFF.,
+3,2023-04-23 09:41:31,2023-04-25 12:12:47,3031.27,2720.23,11.676491295057813,39.62661779220741,Soil moisture 39.63% >= Maximum Threshold (23.10%): Turning PUMP OFF.,
+4,2023-04-27 01:23:03,2023-05-17 19:36:55,29893.87,24541.02,11.677018933257369,33.88672298778646,Soil moisture 33.89% >= Maximum Threshold (23.10%): Turning PUMP OFF.,
+5,2023-05-17 22:12:49,2023-05-22 15:56:32,6823.72,5754.5,8.286594896979825,36.378349564497896,Soil moisture 36.38% >= Maximum Threshold (23.10%): Turning PUMP OFF.,
+6,2023-06-25 12:54:53,2023-07-05 15:54:20,14579.45,14138.13,11.652137343789523,23.864218771303126,Soil moisture 23.86% >= Maximum Threshold (23.10%): Turning PUMP OFF.,

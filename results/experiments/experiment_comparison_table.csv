@@ -1,0 +1,5 @@
+experiment,model_name,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,macro_roc_auc,leaf_spot_recall,anthracnose_recall,healthy_recall,anth_to_healthy_err,healthy_to_anth_err,clean_test_accuracy,clean_test_macro_f1,train_time_sec
+A,Baseline (models/hf_mobilenetv2_jamun),0.9416,0.9265,0.9532,0.9388,0.9418,0.993,0.9697,0.9205,0.9694,24,7,0.9415,0.9371,27895.61
+B,Experiment B: Training-Only Rich Augmentation (mobilenetv2_augmented),0.9309,0.909,0.952,0.9277,0.9312,0.9916,1.0,0.8996,0.9563,27,9,0.9291,0.9235,2408.68
+C,"Experiment C: Partial Backbone Fine-Tuning (Blocks 11-17, Low LR) (mobilenetv2_finetuned)",0.8939,0.8725,0.9159,0.8909,0.8947,0.9811,0.9621,0.8598,0.9258,46,14,0.893,0.8873,1541.91
+D,Experiment D: Calibrated Sqrt Class-Weighted Loss (mobilenetv2_classweighted),0.9416,0.9343,0.9479,0.9408,0.9417,0.9912,0.9697,0.9351,0.9389,22,14,0.9403,0.9374,2375.61

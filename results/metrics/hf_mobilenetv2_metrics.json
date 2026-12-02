@@ -1,0 +1,67 @@
+{
+  "accuracy": 0.9415971394517283,
+  "precision_macro": 0.9264857437306767,
+  "recall_macro": 0.9532104587192197,
+  "f1_macro": 0.9387661748243623,
+  "precision_weighted": 0.9439641424230724,
+  "recall_weighted": 0.9415971394517283,
+  "f1_weighted": 0.9418011299418644,
+  "roc_auc_macro_ovr": 0.9929723651334686,
+  "roc_auc_per_class": {
+    "leaf_spot": 0.9980605203377481,
+    "anthracnose": 0.9885951390257189,
+    "healthy": 0.9922614360369388
+  },
+  "confusion_matrix": [
+    [
+      128,
+      4,
+      0
+    ],
+    [
+      14,
+      440,
+      24
+    ],
+    [
+      0,
+      7,
+      222
+    ]
+  ],
+  "classification_report": {
+    "leaf_spot": {
+      "precision": 0.9014084507042254,
+      "recall": 0.9696969696969697,
+      "f1-score": 0.9343065693430657,
+      "support": 132.0
+    },
+    "anthracnose": {
+      "precision": 0.975609756097561,
+      "recall": 0.9205020920502092,
+      "f1-score": 0.9472551130247578,
+      "support": 478.0
+    },
+    "healthy": {
+      "precision": 0.9024390243902439,
+      "recall": 0.9694323144104804,
+      "f1-score": 0.9347368421052632,
+      "support": 229.0
+    },
+    "accuracy": 0.9415971394517283,
+    "macro avg": {
+      "precision": 0.9264857437306767,
+      "recall": 0.9532104587192197,
+      "f1-score": 0.9387661748243623,
+      "support": 839.0
+    },
+    "weighted avg": {
+      "precision": 0.9439641424230724,
+      "recall": 0.9415971394517283,
+      "f1-score": 0.9418011299418644,
+      "support": 839.0
+    }
+  },
+  "train_time_sec": 27895.61,
+  "base_hf_model": "linkanjarad/mobilenet_v2_1.0_224-plant-disease-identification"
+}

@@ -1,0 +1,26 @@
+{
+  "total_records": 6216,
+  "valid_records": 4465,
+  "invalid_records": 1751,
+  "fault_breakdown": {
+    "SENSOR_FAULT_DISCONNECTED": 1751
+  },
+  "zero_raw_sensor_rows": 1751,
+  "negative_humidity_rows": 15,
+  "valid_soil_moisture_stats": {
+    "mean": 17.781529222388308,
+    "std": 8.003360892101067,
+    "min": 3.8802054791637914,
+    "q25": 11.74273582846783,
+    "median": 14.835080834122099,
+    "q75": 25.55914151248524,
+    "max": 40.23669742252274
+  },
+  "raw_unfiltered_stats": {
+    "mean": 38.437400842107074,
+    "max": 91.10928364167549,
+    "min": 3.8802054791637914
+  },
+  "datetime_start": "2023-03-15 21:22:03",
+  "datetime_end": "2023-09-20 17:14:44"
+}
